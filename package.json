@@ -1,0 +1,25 @@
+{
+  "name": "w3.5-activity-07-charts",
+  "version": "1.0.0",
+  "description": "Data Visualization with Chart.js - W3.5 Activity 7",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8002",
+    "start": "python3 -m http.server 8002"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0"
+  },
+  "keywords": [
+    "charts",
+    "data-visualization",
+    "api-integration",
+    "chartjs",
+    "javascript"
+  ],
+  "author": "Telebort Education",
+  "license": "MIT",
+  "editor": {
+    "startCommand": "npm run dev"
+  }
+}

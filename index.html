@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chart.js + CoinGecko — W35 Activity 07</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Crypto Data Visualization</h1>
+            <p>Three real-data charts from a single keyless public API (CoinGecko)</p>
+        </header>
+
+        <div class="controls">
+            <button id="loadPriceHistory" class="btn btn-primary">Load BTC Price History (line)</button>
+            <button id="loadTopMovers" class="btn btn-secondary">Load Top Movers (bar)</button>
+            <button id="loadDominance" class="btn btn-accent">Load Market Cap Share (doughnut)</button>
+            <button id="clearCharts" class="btn btn-danger">Clear All Charts</button>
+        </div>
+
+        <div class="status" id="status">
+            <span class="status-indicator">Ready</span>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-container" id="priceHistoryContainer">
+                <h3>📈 BTC — last 7 days</h3>
+                <canvas id="priceHistoryChart"></canvas>
+                <div class="chart-info">
+                    <small>Daily close from CoinGecko <code>/coins/bitcoin/market_chart</code></small>
+                </div>
+            </div>
+
+            <div class="chart-container" id="topMoversContainer">
+                <h3>🚀 Top 5 — 24h % change</h3>
+                <canvas id="topMoversChart"></canvas>
+                <div class="chart-info">
+                    <small>Top 5 by market cap, signed 24h change</small>
+                </div>
+            </div>
+
+            <div class="chart-container" id="dominanceContainer">
+                <h3>🥧 Top 5 — market cap share</h3>
+                <canvas id="dominanceChart"></canvas>
+                <div class="chart-info">
+                    <small>Each coin's % of the top-5 total market cap</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="data-preview">
+            <h3>📋 Raw API response</h3>
+            <pre id="dataPreview">Click a button above to fetch and visualize live data...</pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
